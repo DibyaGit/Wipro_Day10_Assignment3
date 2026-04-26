@@ -1,0 +1,7 @@
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\MiddlewareApp.exe
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\appsettings.Development.json
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\appsettings.json
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\MiddlewareApp.dll
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\MiddlewareApp.deps.json
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\MiddlewareApp.runtimeconfig.json
+c:\Users\KIIT\Desktop\C# demo\Csharp_Day10\MiddlewareApp\bin\Release\net10.0\publish\MiddlewareApp.pdb
